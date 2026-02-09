@@ -1,0 +1,38 @@
+$font-stack: Helvetica, sans-serif;
+@use "./css/classes.scss";
+@use "./css/header.scss";
+@use "./css/sidebar.scss";
+@use "./css/login.scss";
+@use "./css/upload.scss";
+@import url(https://ka-p.fontawesome.com/releases/v6.5.1/css/pro.min.css?token=7777e3ae0a);
+@import url(https://ka-p.fontawesome.com/releases/v6.5.1/css/pro-v4-shims.min.css?token=7777e3ae0a);
+@import url(https://ka-p.fontawesome.com/releases/v6.5.1/css/pro-v4-font-face.min.css?token=7777e3ae0a);
+@import url(https://ka-p.fontawesome.com/releases/v6.5.1/css/pro-v5-font-face.min.css?token=7777e3ae0a);
+
+
+
+:root {
+    --primary-color: #F9F6EE;
+    --secondary-color: #1A1A1A;
+    --text-color: #1A1A1A;
+}
+
+.dark {
+    --primary-color: #1A1A1A;
+    --secondary-color: #F9F6EE;
+    --text-color: #F9F6EE;
+}
+
+body {
+    font-family: $font-stack;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.side-button {
+    margin-top: 10px;
+    margin-right: 10px;
+    height: fit-content;
+}

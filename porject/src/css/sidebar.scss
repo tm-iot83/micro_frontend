@@ -1,0 +1,36 @@
+.decoration-none{
+    margin:0;
+    padding:0;
+   list-style: none;
+   text-decoration: none;
+}
+
+.min-w-225{
+    min-width: 15rem;
+}
+.min-h-screen{
+    min-height: 100vh;
+}
+
+.side-list{
+    padding: 1rem;
+}
+.side-list:hover{
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border-radius: 0.5rem;
+}
+.side-link{
+    padding: 1rem;
+    color:var(--text-color);
+    text-decoration: none;
+}
+.side-link:hover{
+    color: var(--primary-color);
+}
+.sidebar{
+    margin-right: 1rem;
+}
+.border-r{
+    border-right: 2px solid rgb(52, 51, 50);
+}

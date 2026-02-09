@@ -1,0 +1,129 @@
+.upload-container {
+    padding: 2rem;
+    width: 100%;
+    
+    .upload-controls {
+        margin-bottom: 2rem;
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+
+        .file-input {
+            padding: 0.5rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .upload-btn {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+
+            &:hover {
+                opacity: 0.8;
+            }
+
+            &:disabled {
+                opacity: 0.5;
+                cursor: not-allowed;
+            }
+        }
+    }
+
+    .data-table-container {
+        overflow-x: auto;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        border-radius: 8px;
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            
+            th, td {
+                padding: 1rem;
+                text-align: left;
+                border-bottom: 1px solid rgba(0,0,0,0.1);
+            }
+
+            th {
+                background-color: rgba(0,0,0,0.05);
+                font-weight: 600;
+                text-transform: capitalize;
+            }
+
+            tr:hover {
+                background-color: rgba(0,0,0,0.02);
+            }
+        }
+    }
+
+    .skeleton-loader {
+        width: 100%;
+        border-collapse: collapse;
+
+        .skeleton-header {
+            height: 48px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+        }
+
+        .skeleton-row {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+
+            .skeleton-cell {
+                height: 32px;
+                flex: 1;
+                background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+                background-size: 200% 100%;
+                animation: shimmer 1.5s infinite;
+                border-radius: 4px;
+            }
+        }
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+// Dark mode adjustments
+.dark {
+    .upload-container {
+        .data-table-container {
+            table {
+                th, td {
+                    border-bottom: 1px solid rgba(255,255,255,0.1);
+                }
+                th {
+                    background-color: rgba(255,255,255,0.05);
+                }
+                tr:hover {
+                    background-color: rgba(255,255,255,0.02);
+                }
+            }
+        }
+        
+        .skeleton-loader {
+            .skeleton-header, .skeleton-cell {
+                background: linear-gradient(90deg, #2d2d2d 25%, #3d3d3d 50%, #2d2d2d 75%);
+                background-size: 200% 100%;
+            }
+        }
+    }
+}
